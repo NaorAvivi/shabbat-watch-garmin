@@ -5,14 +5,14 @@
 <circle cx="88" cy="88" r="90" fill="#050607" stroke="#15181b" stroke-width="3"/>
 <g fill="#f2f2ee" font-family="'Segoe UI', Arial, sans-serif" text-anchor="middle">
 <text x="54" y="18" font-size="10">78%</text>
-<text x="54" y="56" font-size="11" direction="rtl" unicode-bidi="embed">שבת שלום</text>
+<text x="54" y="56" font-size="11">Shabbat Shalom</text>
 <circle cx="138" cy="38" r="30" fill="none" stroke="#f2f2ee" stroke-width="1.2"/>
 <text x="138" y="35" font-size="10">SAT</text>
 <text x="138" y="49" font-size="10">14</text>
 <text x="88" y="104" font-size="30" font-weight="700" letter-spacing=".5">10:47:05</text>
-<text x="88" y="124" font-size="11" direction="rtl" unicode-bidi="embed">פרשת וירא</text>
-<text x="88" y="140" font-size="10.5" direction="rtl" unicode-bidi="embed">כניסה: 16:21</text>
-<text x="88" y="154" font-size="10.5" direction="rtl" unicode-bidi="embed">יציאה: 17:32</text>
+<text x="88" y="124" font-size="11">Parashat Vayera</text>
+<text x="88" y="140" font-size="10.5">Candles 16:21</text>
+<text x="88" y="154" font-size="10.5">Havdalah 17:32</text>
 </g>
 <rect x="114" y="80" width="38" height="29" fill="none" stroke="#e8875b" stroke-width="1.2" stroke-dasharray="3 2"/>
 </svg>
