@@ -9,12 +9,14 @@ A Connect IQ watch app (Monkey C) that I built for myself and wear every Shabbat
 
 ## The problem
 
-I don't use my phone on Shabbat, but I still want to know the time and when Shabbat ends. A smartwatch can show that, but a normal watch app isn't suitable for Shabbat: the wrist heart-rate sensor, the raise-to-wake gesture and the step counter all keep running. Newer Garmin watches let you turn off step counting. Mine, the Instinct 2X, doesn't.
+I don't use my phone on Shabbat, but I still want to know the time and when Shabbat ends. A smartwatch can show that, but a normal watch app isn't suitable for Shabbat: the wrist heart-rate sensor, the raise-to-wake gesture and the step counter all keep running. Newer Garmin watches let you turn off step counting. Mine, the Instinct 2X, doesn't, and the Connect IQ SDK gives apps no way to turn it off either.
 
 ## How it went
 
-### 1. The step counter
-The heart-rate sensor and the wake gesture can be switched off in the watch settings before Shabbat. The step counter can't, and that was the hard part of the project. It took a long stretch of research and thinking before I found a way to stop the watch from counting steps while the app runs. I tested it on a weekday first, confirmed that no steps were counted, and only then used it on Shabbat. I'm keeping the method itself private for now.
+### 1. The step counter: a limit of the SDK
+The heart-rate sensor and the wake gesture can be switched off in the watch settings before Shabbat. Step tracking can't: the Instinct 2X has no setting for it, and the Connect IQ SDK offers no API that lets an app stop it. Left alone, the watch would count steps and log activity all through Shabbat.
+
+This was the hardest part of the project. After a long stretch of research I built a **system-level workaround**: while the app runs, **the watch counts no steps and logs no activity**. I tested it on a weekday first and confirmed zero steps and nothing logged, and only then wore it on Shabbat. The method stays private.
 
 ### 2. The battery died in the middle of Shabbat
 The first Shabbat version showed only "Shabbat Shalom" and the time with seconds. I went into Shabbat with about 30% battery, and the watch died roughly halfway through: **about 30% gone in 12 hours**, or more. Working through it with an AI assistant, I found the cause: the seconds changed every second, and every change redrew the **whole screen**.
